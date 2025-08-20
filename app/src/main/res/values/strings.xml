@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">远程开关</string>
+    <string name="loading">加载中…</string>
+    <string name="error_message">加载错误</string>
+</resources>
